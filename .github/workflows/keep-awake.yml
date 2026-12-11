@@ -11,4 +11,4 @@ jobs:
     steps:
       - name: Ping Denebola API Health Route
         run: |
-          curl -f -s --max-time 60 https://onrender.com
+          curl -f -s --max-time 60 https://denebola-api.onrender.com
